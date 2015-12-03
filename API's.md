@@ -68,7 +68,7 @@ Requires a path to data and key to delete.
 ###Request 
 Method : DELETE
 
-URI : v1/preferences?path={path-to-data}&keys=1&keys=2...&keys=N
+URI : v1/preferences?path={path-to-data}&keys=1,2...N
 
 ###Response
 
